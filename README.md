@@ -9,3 +9,4 @@ A strong encryption tool combined with obfuscation logic. There are multiple enc
 - Egisterr (Helping on building this project)
 - And all member of Eshan Creative Group (3rd-party, JP)
 - And all member of Eshan Creative Group (MY)
+- Guest MNO Developer (For creating Windows x64-bit version)
